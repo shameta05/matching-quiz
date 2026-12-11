@@ -1,0 +1,57 @@
+.mq-theme {
+  --mq-primary: #6D28D9;
+  --mq-settings: #4C1D95;
+  --mq-workspace: #DDD6FE;
+  --mq-paper: #FFFFFF;
+  --mq-pink: #BE185D;
+  --mq-green: #15803D;
+  --mq-apple: #4D7C0F;
+  --mq-gold: #A16207;
+  --mq-blue: #1D4ED8;
+  --mq-grey: #3F3F46;
+  --mq-orange: #C2410C;
+  --mq-teal: #0F766E;
+  --mq-text: #263244;
+}
+.eduvels.mq-theme .content { background: var(--mq-workspace); }
+.eduvels.mq-theme .panel.mq-workspace {
+  background: var(--mq-workspace);
+  border: 1px solid #C4B5FD;
+  border-radius: 14px;
+  padding: 16px;
+  min-width: 0;
+}
+.mq-theme .mq-title, .mq-theme .mq-settings-header {
+  background: var(--mq-settings);
+  color: white;
+  padding: 14px 18px;
+  border-radius: 10px;
+}
+.mq-theme .mq-title { font-size: 20px; }
+.mq-theme .mq-navigation { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.eduvels.mq-theme .row.mq-navigation button {
+  background: var(--mq-primary); color: white; border: none;
+  border-radius: 8px; padding: 10px 16px; font-weight: 600; cursor: pointer;
+}
+.mq-theme .mq-question {
+  --mq-question-color: var(--mq-primary);
+  background: var(--mq-paper); border: 2px solid var(--mq-question-color);
+  border-radius: 12px; margin-bottom: 16px;
+}
+.mq-theme .mq-question:nth-child(8n+2) { --mq-question-color: var(--mq-pink); }
+.mq-theme .mq-question:nth-child(8n+3) { --mq-question-color: var(--mq-green); }
+.mq-theme .mq-question:nth-child(8n+4) { --mq-question-color: var(--mq-apple); }
+.mq-theme .mq-question:nth-child(8n+5) { --mq-question-color: var(--mq-gold); }
+.mq-theme .mq-question:nth-child(8n+6) { --mq-question-color: var(--mq-blue); }
+.mq-theme .mq-question:nth-child(8n+7) { --mq-question-color: var(--mq-grey); }
+.mq-theme .mq-question:nth-child(8n+8) { --mq-question-color: var(--mq-orange); }
+.mq-theme .mq-question-header { background: var(--mq-question-color); color: white; padding: 12px 16px; font-weight: bold; border-radius: 9px 9px 0 0; }
+.mq-theme .mq-question-body { background: white; padding: 16px; }
+.mq-theme .mq-save, .mq-theme .mq-submit, .mq-theme .mq-delete { color: white; border: none; padding: 10px 18px; border-radius: 8px; cursor: pointer; }
+.mq-theme .mq-save, .mq-theme .mq-submit { background: var(--mq-green); }
+.mq-theme .mq-delete { background: var(--mq-pink); }
+
+.eduvels.mq-theme .row.mq-navigation{margin-bottom:12px;gap:8px;align-items:center;}
+.mq-theme .mq-compact-title{flex:1;min-width:120px;margin:0;font-size:17px;color:#4C1D95;text-align:center;overflow-wrap:anywhere;}
+.eduvels.mq-theme .row.mq-navigation button{padding:8px 12px;font-size:13px;}
+.eduvels.mq-theme .panel.mq-workspace{padding:12px;}
